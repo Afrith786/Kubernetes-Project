@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/Afrith786/kubernetes-veeraops-ecommerce-microservices-app.git
+    repoURL: https://github.com/Afrith786/Kubernetes-Project.git
     path: frontend/earphones
     targetRevision: main
   destination:
